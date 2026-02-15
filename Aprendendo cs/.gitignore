@@ -1,0 +1,19 @@
+# Build
+bin/
+obj/
+
+# User-specific
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Publish output (se você não quer versionar o exe)
+**/publish/
+
+# OS
+.DS_Store
+Thumbs.db
